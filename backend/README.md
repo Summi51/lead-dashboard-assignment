@@ -20,8 +20,8 @@ http://localhost:8000/api/login
 
 ```json
 {
-  "email": "admin@futeservices.com",
-  "password": "admin123"
+  "email": "your-admin-email",
+  "password": "your-admin-password"
 }
 ```
 

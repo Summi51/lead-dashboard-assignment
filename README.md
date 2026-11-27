@@ -100,18 +100,6 @@ Supported filters:
 
 ---
 
-# Login Credentials
-
-```
-Email:
-admin@futeservices.com
-
-Password:
-admin123
-```
-
----
-
 # Backend Setup
 
 Go to backend folder:
@@ -130,7 +118,7 @@ Create `.env` file:
 
 ```
 PORT=8000
-JWT_SECRET=your_secret_key
+JWT_SECRET=<set-your-own-secret>
 ```
 
 Run server:
