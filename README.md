@@ -170,10 +170,7 @@ POST
 Request:
 
 ```json
-{
- "email":"admin@futeservices.com",
- "password":"admin123"
-}
+
 ```
 
 Response:
